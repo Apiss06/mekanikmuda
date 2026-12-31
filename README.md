@@ -1,0 +1,17 @@
+Mekanik Muda - Aplikasi Manajemen Bengkel
+
+Nama : M.Nafis Alfarisy (NIM 25120035)
+
+Aplikasi desktop Java Swing dan MySQL untuk mencatat servis motor, stok sparepart, dan jadwal ganti oli.
+
+Fitur
+CRUD pelanggan, motor, dan sparepart
+Transaksi servis dengan struk berkas teks
+Riwayat servis berdasarkan plat nomor
+Stok masuk, keluar, koreksi, dan penanda stok menipis
+Pengingat ganti oli melalui WhatsApp
+Cara menjalankan
+Buka folder ini di NetBeans (JDK 25).
+Nyalakan MySQL di XAMPP, lalu import database.sql lewat phpMyAdmin (database bengkel).
+Tambahkan driver di folder lib/ ke Libraries proyek.
+Jalankan MainApp.java sebagai aplikasi GUI.
