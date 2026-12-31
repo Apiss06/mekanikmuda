@@ -1,0 +1,6 @@
+BENGKEL MEKANIK MUDA
+Plat: 03748
+
+service x1 = Rp90000
+
+TOTAL: Rp90000
