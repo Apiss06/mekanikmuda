@@ -1,6 +1,9 @@
 # Mekanik Muda - Aplikasi Manajemen Bengkel
 
-Nama : M.Nafis Alfarisy (NIM 25120035)
+Kelompok Muda : 25120035 M.Nafis Alfarisy 
+                25120012 Rizqi Amal Firdausy
+                25120013 Intan Nur Sholehah
+                25120024 khumaidi abdillah
 
 Aplikasi desktop Java Swing dan MySQL untuk mencatat servis motor, stok sparepart, dan jadwal ganti oli.
 
